@@ -1,13 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>DOM</h1>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <title>My Resume</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-gray-100 p-8">
+    <!-- Resume Heading -->
+    <h1 id="heading" class="text-3xl font-bold text-black-700">Muhammad Ali</h1>
+
+    <p class="text-gray-600 mt-2">Computer Science Student</p>
+
+    <hr class="my-4" />
+
+    <!-- Personal Information -->
+    <h2 class="text-xl font-bold mb-2">Personal Information</h2>
+
+    <p id="email" class="mb-2">Email: ali@gmail.com</p>
+
+    <p id="age" class="mb-2">Age: 22</p>
+
+    <hr class="my-4" />
+
+    <!-- Education -->
+    <h2 class="text-xl font-bold mb-2">Education</h2>
+
+    <p class="info mb-2">BS Computer Science</p>
+
+    <p class="info mb-2">University of Peshawar</p>
+
+    <hr class="my-4" />
+
+    <!-- Skills -->
+    <h2 class="text-xl font-bold mb-2">Skills</h2>
+
+    <p class="mb-2">HTML</p>
+    <p class="mb-2">CSS</p>
+    <p class="mb-2">JavaScript</p>
+
+    <hr class="my-4" />
+
+    <!-- Buttons -->
+    <h2 class="text-xl font-bold mb-3">Modify Resume</h2>
+
+    <button
+      onclick="changeName()"
+      class="bg-gray-600 text-white px-4 py-2 rounded"
+    >
+      Change Name
+    </button>
+
+    <button
+      onclick="changeEducation()"
+      class="bg-red-900 text-white px-4 py-2 rounded"
+    >
+      Change Education
+    </button>
+
+    <button
+      onclick="changeSkills()"
+      class="bg-blue-900 text-white px-4 py-2 rounded"
+    >
+      Change Skills
+    </button>
     <script src="first.js"></script>
-</body>
+  </body>
 </html>
