@@ -75,7 +75,7 @@ btn.addEventListener("click", () => {
 
             <p>Gender: ${gender ? gender.value : "Not selected"}</p>
 
-            <p>Courses: ${courses.length > 0 ? courses.join(", ") : "Not selected"}</p>
+            <p>Courses: ${courses.length > 0 ? courses : "Not selected"}</p>
 
         </div>
 
