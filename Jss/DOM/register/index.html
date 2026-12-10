@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register-form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="parent_container">
+      <div id="heading">
+        <h1>Student Registration Form</h1>
+      </div>
+      <div id="form">
+        <form action="regiter.js">
+          <label for="fn"><h3>First Name</h3></label>
+          <input type="text" id="fn" placeholder="Enter your first name" />
+          <br /><br />
+          <label for="ln"><h3>Last Name</h3></label>
+          <input type="text" id="ln" placeholder="Enter your last name" />
+          <br /><br />
+          <label for="cn"><h3>CNIC</h3></label>
+          <input type="text" id="cn" placeholder="xxxxx-xxxxxxx-x" />
+          <br /><br />
+          <h3 id="gd">Gender</h3>
+          <input type="radio" id="male" name="gender" value="Male" />
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="Female" />
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="Other" />
+          <label for="other">Other</label>
+          <br /><br />
+          <h3 id="cr">Select Courses</h3>
+          <input type="checkbox" id="html" />
+          <label for="html">HTML</label>
+          <br />
+          <input type="checkbox" id="css" />
+          <label for="css">CSS</label>
+          <br />
+          <input type="checkbox" id="js" />
+          <label for="js">JavaScript</label>
+        </form>
+      </div>
+      <div id="button">
+        <button type="submit" id="register">Submit Form</button>
+      </div>
+       <!-- Display student details here -->
+      <div id="result"></div>
+    </div>
+
+    <script src="event.js"></script>
+  </body>
+</html>
