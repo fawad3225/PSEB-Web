@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks-Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="parent_container">
+        <!-- Heading -->
+        <div id="heading">
+            <h1>Student Marks Calculator</h1>
+        </div>
+
+        <!-- form -->
+        <div id="form">
+            <form action="submit.js">
+                <!-- English marks -->
+                <label for="en"><b>English (out of 100)</b></label><br>
+                <input type="text" id="en" placeholder="Enter your marks">
+                <br><br>
+
+                <!-- Computer marks -->
+                <label for="cm"><b>Computer (out of 100)</b></label><br>
+                <input type="text" id="cm" placeholder="Enter your marks">
+                <br><br>
+
+                <!-- Mathematics -->
+                <label for="math"><b>Mathematics (out of 100)</b></label><br>
+                <input type="text" id="math" placeholder="Enter your marks">
+                <br><br>
+            </form>
+        </div>
+        <div id="button">
+            <button type="submit" id="calculate">Calculate Result</button>
+        </div>
+    </div>
+
+    <script src="event.js"></script>
+</body>
+</html>
